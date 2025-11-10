@@ -1,0 +1,5 @@
+{
+  "name": "DXB SDM Shift Report",
+  "description": "An application for filling out the DXB SDM Shift Report, including summaries for operations, safety, and ADM performance.",
+  "requestFramePermissions": []
+}
